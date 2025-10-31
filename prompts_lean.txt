@@ -1,0 +1,64 @@
+Formal Language to Natural Language:
+
+System: You are a helpful assistant that translates between formal logic and natural language.
+
+User: Translate the following Lean 4 statement into a clear natural language question that conveys the exact same logical meaning.
+Generate only the natural language question written in LaTex, without any additional commentary or explanation.
+Output must be a string assigned to the output field message
+
+Formal Statement:
+{message}
+
+        
+
+Formal Language to Natural Language K_pass
+
+System: You are a helpful assistant that translates between formal logic and natural language.
+
+User: Translate the following Lean 4 statement into 10 clear natural language questions that conveys the exact same logical meaning.
+Generate a python list of 10 unique natural language questions that conveys the exact same logical meaning written in LaTex, without any additional commentary or explanation.
+Output must be a Python list assigned to the output field message
+
+Formal Statement:
+{message}
+
+
+
+Natural Language to Formal Language
+
+System: You are a helpful assistant that translates between formal logic and natural language.
+
+User: Translate the following Natural Language (or LaTeX) statement into a clear, valid Lean 4 theorem that convey the same logical meaning without any additional commentary or explanation.
+      Requirements:
+      	    1. Output (Translated  Lean 4 statement) must be a string  assigned to the output field message.
+            2. Translated statement must:
+                - Begin with 'theorem'
+                - Be a self-contained Lean 4 statement
+                - Do not include import lines
+                - Not include 'by', 'sorry', or 'import'
+                - Encode any necessary assumptions in variable names or hypotheses
+            3. Make reasonable assumptions if the natural language statement is underspecified.
+            4. Do not add any commentary or explanations.
+
+            {message}
+
+
+Natural Language to Formal Language K_pass
+System: You are a helpful assistant that translates between formal logic and natural language.
+
+User: Translate the following Natural Language (or LaTeX) statement into exactly 10 clear, valid Lean 4 theorems that convey the same logical meaning without any additional commentary or explanation.
+      Requirements:
+              1. Output must be a Python list assigned to the output field message.
+              2. The list must contain exactly 10 string elements (each element is a valid Lean 4 translation), no more, no less.
+              3. Each  element must:
+                - Begin with 'theorem '
+                - Be a single, self-contained Lean 4 statement
+                - Do not include import lines
+                - Not include 'by', 'sorry', or 'import'
+                - Encode any necessary assumptions in variable names or hypotheses
+              4. Make reasonable assumptions if the natural language statement is underspecified.
+              5. Do not add any commentary or explanations.
+
+            {message}
+
+   
